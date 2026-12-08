@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بحث CSS - سارة خالد</title>
+<style>
+body{font-family:Arial,sans-serif;background:#fdf2f8;margin:0;padding:20px;color:#333;line-height:1.8;transition:0.3s}
+.container{max-width:800px;margin:auto;background:white;padding:25px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+h1{text-align:center;color:#be185d}
+h2{color:#9d174d;border-bottom:2px solid #fbcfe8;padding-bottom:5px}
+img{width:100%;border-radius:12px;margin:15px 0}
+table{width:100%;border-collapse:collapse;margin:15px 0}
+th,td{border:1px solid #f9a8d4;padding:10px;text-align:center}
+th{background:#be185d;color:white}
+button{background:#be185d;color:white;border:none;padding:12px 20px;margin:5px;border-radius:20px;font-size:16px;cursor:pointer}
+button:hover{background:#9d174d}
+#welcome{font-weight:bold;color:#be185d;text-align:center;font-size:18px;margin:10px}
+.dark{background:#1f2937 !important;color:white}
+.dark .container{background:#374151;color:white}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>بحث عن لغة CSS</h1>
+<p style="text-align:center"><b>الاسم:</b> سارة خالد خالد محمد<br><b>الفرقة:</b> الثانية</p>
+
+<button onclick="sayHello()">اضغطي هنا للترحيب 👋</button>
+<button onclick="changeColor()">تغيير لون الخلفية 🎨</button>
+<button onclick="toggleSection()">إظهار / إخفاء الخلاصة 👁️</button>
+<p id="welcome"></p>
+
+<h2>المقدمة</h2>
+<p>تعتبر لغة CSS من أهم اللغات المستخدمة في تصميم صفحات الويب، حيث تتحكم في الألوان والخطوط والتنسيق العام للصفحة، وتجعلها أكثر جمالاً وتنظيماً.</p>
+
+<img src="css.jpg" alt="صورة CSS">
+
+<h2>ما هي CSS؟</h2>
+<p>CSS هي اختصار لـ Cascading Style Sheets، وهي اللغة المسؤولة عن تنسيق وتصميم صفحات HTML، مثل تغيير لون الخلفية، حجم الخط، والمسافات بين العناصر.</p>
+
+<h2>مميزات CSS</h2>
+<table>
+<tr><th>الميزة</th><th>الشرح</th></tr>
+<tr><td>تنظيم الشكل</td><td>فصل التصميم عن المحتوى</td></tr>
+<tr><td>توفير الوقت</td><td>تنسيق واحد لكل الصفحات</td></tr>
+<tr><td>جمال الصفحة</td><td>ألوان وخطوط متناسقة</td></tr>
+</table>
+
+<div id="summary">
+<h2>الخلاصة</h2>
+<p>في النهاية، ساعدتنا CSS في تحويل صفحة عادية إلى صفحة احترافية وجميلة، وأضفنا لها تفاعلاً باستخدام JavaScript لجعلها أكثر حيوية.</p>
+</div>
+
+<p style="text-align:center">شكراً لكم ❤️</p>
+</div>
+
+<script>
+function sayHello(){
+document.getElementById("welcome").innerText = "أهلاً بيكي في موقعي، نورتيني! 🌸";
+alert("أهلاً بيكي في بحث سارة خالد خالد ❤️");
+}
+function changeColor(){
+document.body.classList.toggle("dark");
+}
+function toggleSection(){
+var x = document.getElementById("summary");
+if(x.style.display === "none"){x.style.display = "block";}
+else{x.style.display = "none";}
+}
+</script>
+</body>
+</html>
